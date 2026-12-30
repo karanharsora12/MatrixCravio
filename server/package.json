@@ -14,6 +14,10 @@
     "db:migrate:prod": "node dist/database/migrate.js",
     "db:push": "drizzle-kit push",
     "db:seed": "tsx src/database/seed.ts",
+    "db:seed:user": "tsx src/database/seed-user.ts",
+    "db:seed:user:prod": "node dist/database/seed-user.js",
+    "db:truncate": "tsx src/database/truncate.ts",
+    "db:truncate:prod": "node dist/database/truncate.js",
     "test": "vitest run"
   },
   "dependencies": {

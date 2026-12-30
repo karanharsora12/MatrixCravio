@@ -17,6 +17,8 @@
     "db:generate": "npm --prefix server run db:generate",
     "db:migrate": "npm --prefix server run db:migrate",
     "db:seed": "npm --prefix server run db:seed",
+    "db:seed:user": "npm --prefix server run db:seed:user",
+    "db:truncate": "npm --prefix server run db:truncate",
     "test:server": "npm --prefix server test"
   },
   "devDependencies": {
